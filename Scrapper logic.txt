@@ -1,0 +1,17 @@
+PDF Scrapping/
+├── main.py
+├── config.py
+├── modules/
+│   ├── __init__.py
+│   ├── ocr_handler.py
+│   ├── date_extractor.py
+│   ├── invoice_extractor.py
+│   ├── total_extractor.py
+│   ├── billto_extractor.py
+│   ├── file_handler.py
+│   ├── excel_handler.py
+│   └── progress_handler.py
+├── invoices/
+├── output/
+├── debug_ocr/
+└── temp_images/
